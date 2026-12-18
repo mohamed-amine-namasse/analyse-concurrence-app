@@ -3,6 +3,8 @@
     "@astrojs/react": "^7.1.9",
     "@openrouter/sdk": "^1.5.233",
     "@tailwindcss/vite": "^4.3.5",
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/cli": "^2.13.1",
     "apify-client": "^2.26.1",
     "astro": "^7.4.14",
     "axios": "^1.21.1",
@@ -26,6 +28,7 @@
     "doc": "docs"
   },
   "scripts": {
+    "tauri": "tauri",
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
