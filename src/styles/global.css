@@ -64,8 +64,8 @@ select:focus-visible {
   .btn--secondaire:hover { background: var(--primary-bg); }
 
   /* ---------- en-tête ---------- */
-  .entete { background: var(--surface); border-bottom: 1px solid var(--border); padding: 10px 12px; }
-  @media (min-width: 1024px) { .entete { padding: 10px 14px; } }
+  .entete { background: var(--surface); border-bottom: 1px solid var(--border); padding: calc(10px + env(safe-area-inset-top, 0px)) 12px 10px; }
+  @media (min-width: 1024px) { .entete { padding: calc(10px + env(safe-area-inset-top, 0px)) 14px 10px; } }
   .marque__titre { margin: 0; font-size: 18px; font-weight: 700; letter-spacing: .01em; white-space: nowrap; color: var(--text-primary); line-height: 1.25; }
   @media (min-width: 1024px) { .marque__titre { font-size: 19px; } }
   .marque__titre::before { content: ''; display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--primary); box-shadow: 0 0 0 3px var(--primary-bg); margin-right: 9px; vertical-align: 2px; }
@@ -218,7 +218,7 @@ select:focus-visible {
   .popup .lien-fiche { display: inline-block; margin-top: 6px; font-size: 12px; }
 
   /* ---------- mobile ---------- */
-  .nav-mobile { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); background: var(--surface); border-top: 1px solid var(--border); }
+  .nav-mobile { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); background: var(--surface); border-top: 1px solid var(--border); padding-bottom: env(safe-area-inset-bottom, 0px); }
   .nav-mobile__item { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 8px 4px 10px; font-size: 12px; font-weight: 600; color: var(--text-secondary); cursor: pointer; }
   .nav-mobile__item.is-actif { color: var(--primary); }
   .feuille { background: var(--surface); border-top: 1px solid var(--border-strong); border-radius: 10px 10px 0 0; }
@@ -241,8 +241,8 @@ select:focus-visible {
   .kpis-mobile .kpi__valeur { font-size: 26px; }
 
   /* ---------- fiche concurrent ---------- */
-  .fiche-entete { background: var(--surface); border-bottom: 1px solid var(--border); padding: 8px 12px; }
-  @media (min-width: 1024px) { .fiche-entete { padding: 10px 14px; } }
+  .fiche-entete { background: var(--surface); border-bottom: 1px solid var(--border); padding: calc(8px + env(safe-area-inset-top, 0px)) 12px 8px; }
+  @media (min-width: 1024px) { .fiche-entete { padding: calc(10px + env(safe-area-inset-top, 0px)) 14px 10px; } }
   .fiche-ref { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--text-secondary); }
   .pastille { display: inline-block; padding: 2px 7px; border: 1px solid var(--border-strong); border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 12px; font-weight: 500; color: var(--text-primary); background: var(--surface-2); }
   .etat-chargement { padding: 32px; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 13.5px; font-weight: 600; color: var(--primary); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); }
